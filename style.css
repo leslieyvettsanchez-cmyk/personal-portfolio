@@ -1,14 +1,14 @@
 
 /* LESLIE SANCHEZ - YELLOW PORTFOLIO */
 
+
 :root {
   --navy: #292929;
-  --gold: #F5D76E;
-  --cream: #FFFCF2;
+  --gold: #FFD93D;
+  --cream: #FFF5C2;
   --white: #FFFFFF;
   --text: #333333;
 }
-
 * {
   box-sizing: border-box;
 }
