@@ -211,3 +211,18 @@ footer {
   }
 }
 
+/* SMALLER PROFILE PICTURE */
+
+.profile-photo {
+  width: 160px;
+  height: 160px;
+  max-width: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+  border: 4px solid #000000;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+
