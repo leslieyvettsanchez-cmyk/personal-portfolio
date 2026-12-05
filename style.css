@@ -179,6 +179,60 @@ footer {
   html {
     scroll-behavior: auto;
   }
+  
+/* DARK MODE BUTTON */
+
+#theme-toggle {
+  background: #b89555;
+  color: #172b4d;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 25px;
+}
+
+#theme-toggle:hover {
+  background: #e7d9bb;
+}
+
+#theme-toggle:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 4px;
+}
+
+/* DARK MODE COLORS */
+
+body.dark-mode {
+  --cream: #101827;
+  --white: #1e293b;
+  --navy: #e7d9bb;
+  --text: #f1f5f9;
+}
+
+body.dark-mode header,
+body.dark-mode footer {
+  background: #080f1e;
+}
+
+body.dark-mode section {
+  box-shadow: 0 5px 25px rgba(0,0,0,0.2);
+}
+
+body.dark-mode section a {
+  color: #a8d4ff;
+}
+
+body.dark-mode nav a {
+  color: white;
+}
+
+body.dark-mode nav a:hover {
+  color: #101827;
+}
+
 
   * {
     transition-duration: 0.01ms !important;
