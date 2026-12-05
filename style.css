@@ -1,0 +1,186 @@
+
+/* LESLIE SANCHEZ - PERSONAL PORTFOLIO */
+
+:root {
+  --navy: #172b4d;
+  --gold: #b89555;
+  --cream: #faf8f3;
+  --white: #ffffff;
+  --text: #344054;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: var(--cream);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+/* HEADER */
+
+header {
+  background: linear-gradient(135deg, #172b4d, #304d73);
+  color: white;
+  text-align: center;
+  padding: 90px 20px 70px;
+}
+
+header h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  margin: 0 0 15px;
+  letter-spacing: 1px;
+}
+
+header p {
+  font-size: 1.1rem;
+  color: #e7d9bb;
+  margin-bottom: 35px;
+}
+
+/* NAVIGATION */
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 18px;
+  border: 1px solid rgba(255,255,255,0.4);
+  border-radius: 30px;
+  transition: 0.3s ease;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  background: var(--gold);
+  color: var(--navy);
+  border-color: var(--gold);
+}
+
+/* MAIN CONTENT */
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+section {
+  background: var(--white);
+  padding: 40px;
+  margin-bottom: 30px;
+  border-radius: 14px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+  border-left: 4px solid var(--gold);
+}
+
+section h2 {
+  font-family: Georgia, serif;
+  font-size: 2rem;
+  color: var(--navy);
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+section h3 {
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+
+section p {
+  margin-top: 8px;
+}
+
+/* SKILLS */
+
+ul {
+  padding-left: 25px;
+}
+
+li {
+  margin-bottom: 12px;
+}
+
+li::marker {
+  color: var(--gold);
+}
+
+/* LINKS */
+
+a {
+  color: #235b91;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
+}
+
+/* FOOTER */
+
+footer {
+  background-color: var(--navy);
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 600px) {
+  header {
+    padding: 60px 20px 45px;
+  }
+
+  header h1 {
+    font-size: 2.5rem;
+  }
+
+  nav {
+    gap: 8px;
+  }
+
+  nav a {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+  }
+
+  main {
+    padding: 20px 12px;
+  }
+
+  section {
+    padding: 25px 20px;
+  }
+
+  section h2 {
+    font-size: 1.6rem;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
